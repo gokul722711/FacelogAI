@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Training data
+TrainingImageLabel/
+dataset/
+*.yml
+
+# Environment files
+.env
+
+# IDE / system files
+.vscode/
+.idea/
+.DS_Store
+*.log
